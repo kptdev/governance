@@ -9,10 +9,7 @@ described here.
 Every repo has two code owners defined in the CODEOWNERS file of the repo and the kptdev GitHub organization has an
 [approvers](https://github.com/orgs/kptdev/teams/approvers) and a
 [maintainers](https://github.com/orgs/kptdev/teams/maintainers) group. Each PR should have at least 2 approvals and the
-approvers should not be from the same company. Each PR should have at least 2 approvals from the members of the
-[approvers](https://github.com/orgs/kptdev/teams/approvers) group and at least 1 approvals from a member of the
-[maintainers](https://github.com/orgs/kptdev/teams/maintainers) group. Each PR should have an approval from one of the
-code owners of the repo. Code owners are defined in the CODEOWNERS file in each repo.
+approvers should not be from the same company. Each PR should have at least 2 approvals. There are 2 approvals are required from the members of the [approvers](https://github.com/orgs/kptdev/teams/approvers) group and at least 1 approval from a member of the [maintainers](https://github.com/orgs/kptdev/teams/maintainers) group. Additionally each PR should have an approval from one of the code owners of the repo. Code owners are defined in the CODEOWNERS file in each repo. The same person can approve as an approver, a maintainer and a code owner.
 
 ### Contributor ladder
 
