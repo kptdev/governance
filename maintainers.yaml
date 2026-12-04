@@ -1,48 +1,5 @@
 maintainers:
-- name: Istvan Kispal
-  github: kispaljr
-  email: istvan.kispal@nokia.com
-  company: Nokia
-  projects:
-    - krm-functions-sdk
-    - krm-functions-catalog
-    - kpt
-    - porch
-- name: Liam Fallon
-  email: liam.fallon@est.tech
-  company: Ericsson Software Technology
-  github: liamfallon
-  projects:
-    - krm-functions-sdk
-    - krm-functions-catalog
-    - kpt
-    - porch
-- name: Ciaran Johnston
-  email: ciaran.johnston@ericsson.com
-  github: ciaranjohnston
-  company: Ericsson
-  projects:
-    - governance
-    - .github
-- name: Gergely Csatari
-  email: gergely.csatari@nokia.com
-  github: CsatariGergely
-  company: Nokia
-  projects:
-    - governance
-    - .github
-- name: Fiachra Corcoran
-  email: fiachra.corcoran@est.tech
-  github: efiacor
-  company: Ericsson Software Technology
-  projects:
-    - porch
-- name: Laszlo Mozes
-  email: laszlo.mozes@nokia.com
-  github: mozesl-nokia
-  company: Nokia
-  projects:
-    - porch
+- reference: https://github.com/kptdev/.project/blob/main/maintainers.yaml
 
 emeritus-maintainers:
 - name: Anna Song
